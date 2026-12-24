@@ -5,6 +5,7 @@
     "version": "1.4.0",
     "orientation": "portrait",
     "ios": { "bundleIdentifier": "com.acme.shop" },
-    "android": { "package": "com.acme.shop" }
+    "android": { "package": "com.acme.shop" },
+    "extra": { "apiBaseUrl": "https://api.acme.example" }
   }
 }
