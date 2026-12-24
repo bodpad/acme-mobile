@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Acme",
+    "slug": "acme-mobile",
+    "version": "1.4.0",
+    "orientation": "portrait",
+    "ios": { "bundleIdentifier": "com.acme.shop" },
+    "android": { "package": "com.acme.shop" }
+  }
+}
